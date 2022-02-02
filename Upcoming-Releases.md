@@ -1,10 +1,10 @@
-# v3.0.0
-**due date**: 2021-10-01
+# v3.1.0
+**due date**: 2022-02-07
 
 **description**:
 This is the first release where the CLIMADA sources have been devided into climada_python (core) and climada_petals (extensions).
 
-**changed environment**:
+**environment deviation from CLIMADA core**:
 * ?
 
 **new features**:
@@ -15,3 +15,7 @@ This is the first release where the CLIMADA sources have been devided into clima
 
 **minor changes**:
 * ?
+
+
+ v3.0.0
+**due date**: 2021-10-01, skipped
