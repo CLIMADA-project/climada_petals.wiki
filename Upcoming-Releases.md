@@ -15,7 +15,7 @@
 - ?
 
 **minor changes**:
-- ?
+- tutorials: overhaul and consolidation
 
 <del>
 
