@@ -1,3 +1,24 @@
+# v3.2.0
+**due date**: 2022-08-15<br>
+**code freeze**: 2022-07-01
+
+**description**:
+
+**changed environment**:
+- ?
+
+**new features**:
+- ?
+
+**updated features**:
+- ?
+
+**minor changes**:
+- ?
+
+<del>
+
+# 3.1.0
 **description**:
 This is the first release where the CLIMADA sources have been devided into climada_python (core) and climada_petals (extensions).
 
@@ -32,3 +53,5 @@ This is the first release where the CLIMADA sources have been devided into clima
 
 * engine
   * supplychain
+
+</del>
