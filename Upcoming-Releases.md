@@ -4,14 +4,15 @@
 
 **description**:
 
-**changed environment**:
+**environment**:
 - ?
 
 **new features**:
 - ?
 
 **updated features**:
-- ?
+- same as climada_python 3.1.0
+- scikit-image>=0.19
 
 **minor changes**:
 - ?
