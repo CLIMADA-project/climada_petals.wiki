@@ -9,7 +9,7 @@
 - scikit-image>=0.19
 
 **new features**:
-- ?
+- Cyclone XML ([cxml](http://www.bom.gov.au/cyclone/cxmlinfo/)) reader for TC forecast products
 
 **updated features**:
 - ?
