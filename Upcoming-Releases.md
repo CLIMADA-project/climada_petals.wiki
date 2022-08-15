@@ -5,14 +5,14 @@
 **description**:
 
 **environment**:
-- ?
+- same as climada_python 3.2.0
+- scikit-image>=0.19
 
 **new features**:
 - ?
 
 **updated features**:
-- same as climada_python 3.2.0
-- scikit-image>=0.19
+- ?
 
 **minor changes**:
 - ?
