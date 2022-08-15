@@ -11,7 +11,7 @@
 - ?
 
 **updated features**:
-- same as climada_python 3.1.0
+- same as climada_python 3.2.0
 - scikit-image>=0.19
 
 **minor changes**:
